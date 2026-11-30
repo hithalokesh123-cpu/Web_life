@@ -1,0 +1,46 @@
+//* api => acts  a bridge between system servers
+
+//^fetch=> fetch is in -built method that deals with data with data like CRUD operation.
+//^ it fetch a api link and gives the  promise
+//^THE DEFAULT METHOD OF FETCH IS GET
+
+// ** the method of the fetch is :
+//&      1) post      2)get
+
+//*post syntax:
+// data= fetch("path",{
+//     method:'POST'
+// })
+
+//*GET
+//& fetch => it fetch a api link and gives the promise 
+//&.json=> used to fetch data in readable format.
+// *it will give the output as <promise pending >
+//*traditinal way 
+// let data=fetch('https://api.github.com/users')        //~ api link=> go to chrome-> search ('api.github.com/user') to get link
+// // console.log(data);                                    //Promise { <pending> }
+//     .then((result)=>{
+//          console.log(result)         //it gives non readable data ->  (status: 200,date: 'Mon, 30 Nov 2026 17:33:24 GMT','x-xss-protection': '0',)
+//          return result.json()        // to make readable we have to convert the data into json format
+//    })
+//     .then((finalData)=>{
+//          console.log(finalData)      //readable data   {  login: 'KirinDave', id: 36, node_id: 'MDQ6VXNlcjM2',}
+//     })
+//     .catch((err)=>{
+//          console.log(err)
+//    })
+
+
+//* modern way
+// let data=fetch('https://api.github.com/users')
+// async function Handlingfetch(){
+//     try{
+//         let result = await data                //Promise { <pending> }          
+//         let final= await result.json()         //readable data   {  login: 'KirinDave', id: 36, node_id: 'MDQ6VXNlcjM2',} 
+//         console.log(final)
+//     }
+//     catch(err){
+//         console.log(err)
+//     }
+// }
+// Handlingfetch()
