@@ -144,7 +144,7 @@
 //     console.log(x)
 // }
 
-//keys()
+// keys()
 // a=[10,20,30,40]
 // for(let x of a.keys()){
 //     console.log(x)
@@ -173,9 +173,9 @@
 // console.log(array.some((num)=>num>5))
 
 //fill()=> working like replace
-let arr=[1,2,3,4,5,6,7]
-// console.log(arr.fill("sonal",3,6))
-console.log(arr.fill("sonal",2,6))
+// let arr=[1,2,3,4,5,6,7]
+// // console.log(arr.fill("sonal",3,6))
+// console.log(arr.fill("sonal",2,6))
 
 //find()
 // let arr=[1,2,3,4,5]
@@ -232,7 +232,7 @@ console.log(arr.fill("sonal",2,6))
 //toSorted()
 // a1=[1,8,4,20,12]
 // console.log(a1.toSorted(function(a,b){                      //[ 1, 4, 8, 12, 20 ]
-//     console.log('a: ', a, 'b: ',b)
+//     // console.log('a: ', a, 'b: ',b)
 //     return a-b
 // }) )
 // console.log(a1.toSorted((a,b)=>b-a))                        //[ 20, 12, 8, 4, 1 ]
