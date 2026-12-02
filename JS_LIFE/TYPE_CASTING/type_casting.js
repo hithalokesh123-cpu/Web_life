@@ -137,15 +137,18 @@
 // let data='somu' && true                                            //true
 // let data= false && 'somu'                                          //false
 // let data='rani' && 'somu'                                          //somu
+// let data='somu' && null                                              //null
+
 // console.log(data)
 
 
 // || 
-// let data=true || false                                             //false
+// let data=true || false                                             //true
 // let data=true || 'somu'                                            //true
 // let data='rani'  || 'somu'                                         //rani
 // let data='rani'|| false                                            //rani
 // let data= false || 'somu'                                          //somu
+// let data=false || null                                                //null 
 // console.log(data)
 
 // !
