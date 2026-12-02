@@ -54,9 +54,10 @@
 // console.log(res)
 
 //filter out empty string from the  array
-// data=['somu',' ','ramu','gangu',' ']
-// let res=data.filter((item,index,org)=>item!=' ' && item)
-// console.log(res)
+data=['somu',' ','ramu','gangu',null]
+let res=data.filter((item,index,org)=>item!=' '  &&
+item)
+console.log(res)
 
 //name which consiting of 'a'
 // data=['somu','moni','ramu','gangu','goldy']
@@ -107,3 +108,28 @@
 // s='marvolous'
 // let res = s.split('').reduce((acc,x)=>acc+1,0)
 // console.log(res)
+
+// a=[2,16,3,5,8]
+// let arr= a.map((item)=>{
+//     if (item%2==0){
+//         return item
+//     }
+// })
+// console.log(arr)                      //[ 2, 16, undefined, undefined, 8 ]
+
+// a=[2,16,3,5,8]
+// let arr= a.map((item)=>item**2)
+//     console.log(arr)
+
+// let arr=[2,16,3,5,8]
+// let odd=function(item){
+//     return item%2==1
+// }
+
+// console.log(arr.filter(odd))
+
+// console.log( arr.filter( function (item){
+//      item%2==1
+// }))
+
+// console.log(arr.filter (  item=> item%2==1))
