@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>Smart Sports <span>Quiz Agent</span></h1>
+  <p>Pick a sport and a difficulty. Gemini AI writes a brand-new 10-question quiz just for you.</p>
+</section>
+{% if message %}<div class="alert">{{ message }}</div>{% endif %}
+<form action="/quiz" method="get" class="panel">
+  <h2>1. Choose a sport</h2>
+  <div class="grid">
+    {% for name, icon in sports.items() %}
+    <label class="choice"><input type="radio" name="sport" value="{{ name }}" required>
+      <span class="card"><b>{{ icon }}</b>{{ name }}</span></label>
+    {% endfor %}
+  </div>
+  <h2>2. Choose difficulty</h2>
+  <div class="grid grid-3">
+    {% for d in difficulties %}
+    <label class="choice"><input type="radio" name="difficulty" value="{{ d }}" required>
+      <span class="card small">{{ d }}</span></label>
+    {% endfor %}
+  </div>
+  <button class="btn" type="submit">Start Quiz →</button>
+</form>
+{% endblock %}

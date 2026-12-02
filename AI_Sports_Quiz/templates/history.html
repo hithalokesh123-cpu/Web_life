@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}History{% endblock %}
+{% block content %}
+<section class="panel">
+  <h2>Quiz History</h2>
+  {% if message %}<div class="alert">{{ message }}</div>{% endif %}
+  {% if history %}
+  <div class="table-wrap"><table>
+    <tr><th>ID</th><th>Sport</th><th>Level</th><th>Score</th><th>%</th><th>Date</th><th></th></tr>
+    {% for h in history %}
+    <tr><td>{{ h.id }}</td><td>{{ h.sport }}</td><td>{{ h.difficulty }}</td>
+      <td>{{ h.correct_answers }}/{{ h.total_questions }}</td><td>{{ h.score_percentage }}%</td>
+      <td>{{ h.taken_at }}</td><td><a href="/result/{{ h.id }}">View</a></td></tr>
+    {% endfor %}
+  </table></div>
+  {% elif not message %}<p>No quizzes yet. <a href="/">Take your first one!</a></p>{% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Results{% endblock %}
+{% block content %}
+<section class="panel center">
+  <h2>{{ r.sport }} · {{ r.difficulty }}</h2>
+  <div class="ring" style="--p: {{ r.score_percentage }}"><span>{{ r.score_percentage|round|int }}%</span></div>
+  <p class="big">{{ message }}</p>
+  <div class="stats">
+    <div class="stat good"><b>{{ r.correct_answers }}</b>Correct</div>
+    <div class="stat bad"><b>{{ r.total_questions - r.correct_answers }}</b>Incorrect</div>
+    <div class="stat"><b>{{ r.total_questions }}</b>Total</div>
+  </div>
+  <a class="btn" href="/quiz?sport={{ r.sport }}&difficulty={{ r.difficulty }}">Retake Quiz</a>
+  <a class="btn ghost" href="/">New Sport</a>
+</section>
+<section class="panel">
+  <h2>Review</h2>
+  {% for d in r.details %}
+  <div class="review {{ 'ok' if d.is_correct else 'no' }}">
+    <b>{{ loop.index }}. {{ d.question }}</b>
+    <p>Your answer: {{ d.options[d.chosen] }} {{ '✅' if d.is_correct else '❌' }}</p>
+    {% if not d.is_correct %}<p>Correct answer: {{ d.options[d.correct] }}</p>{% endif %}
+    <p class="muted">💡 {{ d.explanation }}</p>
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}
