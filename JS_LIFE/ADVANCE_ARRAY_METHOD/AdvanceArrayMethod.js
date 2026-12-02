@@ -133,3 +133,4 @@ console.log(res)
 // }))
 
 // console.log(arr.filter (  item=> item%2==1))
+
