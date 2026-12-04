@@ -227,6 +227,8 @@ console.log(x)
  =>single line destructuring is not possible
  =>double line destructuring is possible
 
+//********************** Day 9 ****************************************
+
 
 
  
