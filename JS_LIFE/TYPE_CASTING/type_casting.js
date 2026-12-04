@@ -154,3 +154,10 @@
 // !
 // console.log(!!"remo")                                                 //true
 // console.log(!!!"remo")                                                //false
+
+
+
+let a=' '
+console.log(a)
+console.log(String(a))
+console.log(toString(a))
