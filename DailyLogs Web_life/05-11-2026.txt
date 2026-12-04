@@ -228,8 +228,57 @@ console.log(x)
  =>double line destructuring is possible
 
 //********************** Day 9 ****************************************
+MEANING OF JavaScript
+BRENDAN EICH IN 1995
+CHARACTERISTICS OF JS
+=>CLIENT-SIDE SCRIPTING language
+=>dYNAMICALLY TYPED language
+=>weakly typed language
+=>synchronus in nature
 
+javascript runtime environment 
+run the javascript code
+datatype
 
+operator
+unaary operator
+arithmetic operator
+comparision operator
+logical operator
+bitwise operator
+ternary operator
+
+scope of variable
+var a=10
+let b=20
+console.log(b)
+const c=30
+console.log(a)
+{
+  var a=20
+  console.log(a)
+  let b='hello'
+  console.log(b)
+}
+console.log(a)
+console.log(b)
+
+function
+types of function
+
+string 
+static methods
+instance methods
+
+array
+Static methods
+instance methods
+
+object 
+ways to access (.) []
+advantages of using []
+modifying the object property
 
  
+
 
