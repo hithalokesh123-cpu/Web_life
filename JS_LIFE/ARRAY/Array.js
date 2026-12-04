@@ -62,10 +62,10 @@
 // }
 
 // ^############## 3)Array.of() ############
-// let a=[1,2,3,4,5,9,10]
-// console.log(Array.of(a))
-// console.log(Array.of(10))
-// console.log(Array.of(1,2,3,))
+let a=[1,2,3,4,5,9,10]
+console.log(Array.of(a))
+console.log(Array.of(10))
+console.log(Array.of(1,2,3,))
 
 
 //INSTANCE METHOD OF ARRAY

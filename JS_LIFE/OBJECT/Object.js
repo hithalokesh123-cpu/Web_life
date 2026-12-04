@@ -191,6 +191,8 @@
 // console.log(Info_user)                 //{ pass_code: '7654hgfdfuytr', name: 'Yashu', age: 25, flag: false }
 
 
+
+
 //seal()
 // let emp_info={
 //     full_name:'Dinku Maharaja',
@@ -202,17 +204,19 @@
 
 // console.log('After sealing the object data')
 
-// //delete the pan_no
-// // delete emp_info.pan_no
-// // console.log(emp_info)                            // no same emp_info ,not deleted
+// delete the pan_no
+// delete emp_info.pan_no
+// console.log(emp_info)                            // no same emp_info ,not deleted
 
-// //UPDATE AGE = 37
-// // emp_info.age=37
-// // console.log(emp_info)                               //yes upadate age =37 ,rest all same 
+// UPDATE AGE = 37
+// emp_info.age=37
+// console.log(emp_info)                               //yes upadate age =37 ,rest all same 
 
 // //addition
 // emp_info.refer='rani'
 // console.log(emp_info)                                //no changes ,not added refer=rani same emp_info
+
+
 
 
 //Object.isSealed()
