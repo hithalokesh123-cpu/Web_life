@@ -568,3 +568,37 @@
 // a=[10,20,30,40,50]
 // x=[1,20,30]
 // y=[30,40,50]
+
+
+//##############################################################################################
+//1.filter the student who had passed (marks greater than or equal to 35)
+student=[
+    {name:'manu',marks:45},
+    {name:'nanu',marks:25},
+    {name:'sanu',marks:55},
+    {name:'panu',marks:15},
+    {name:'tanu',marks:75}
+]
+// let pass=student.filter((x)=>x.marks>=35)
+// console.log(pass)
+
+//2. find the student who scored the highest marks
+// let highestmarks=student.reduce((max,s)=>s.marks > max.marks? s:max)
+// console.log(highestmarks)
+
+//3. calculate the average marks
+// let total=student.reduce((sum,s)=>sum+s.marks,0)
+// let average=total/student.length;
+// console.log(average)
+
+
+//4.create a new array containg only student name
+// let names= student.map((item)=>item.name)
+// console.log(names)
+
+//5.Sort student by marks in descending order without mutating the original array
+// let sort = student.slice().sort((a,b)=>b.marks-a.marks)
+// console.log(sort)
+
+
+//
