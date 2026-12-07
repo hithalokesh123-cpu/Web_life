@@ -600,5 +600,5 @@ student=[
 // let sort = student.slice().sort((a,b)=>b.marks-a.marks)
 // console.log(sort)
 
+//################################## day 10 ############################################
 
-//
