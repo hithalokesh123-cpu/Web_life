@@ -1,0 +1,26 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+html,body{
+    width:100vw;
+    height:100vh;
+    display :flex;
+}
+.personalcard{
+    height:500px;
+    width:800px;
+    background-color:rgb(178, 178, 179);
+    align-item:center;
+
+}
+.avatar{
+   height:120px;
+   width:120px;
+   border-radius:50%;
+   background-colour:rgb(14, 14, 74);
+}
+.h1{
+    text-color:black;
+}
