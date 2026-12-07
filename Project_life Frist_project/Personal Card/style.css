@@ -4,23 +4,61 @@
     box-sizing:border-box;
 }
 html,body{
+    background-color:rgb(129, 129, 232);
     width:100vw;
     height:100vh;
+    position :relative;
     display :flex;
+    justify-content:center;
 }
 .personalcard{
     height:500px;
-    width:800px;
-    background-color:rgb(178, 178, 179);
-    align-item:center;
+    width:500px;
+    border:2px solid black;
+    border-radius:20px;
+    position:absolute;
+    left:30%;
+    top:10%;
 
 }
 .avatar{
-   height:120px;
-   width:120px;
-   border-radius:50%;
-   background-colour:rgb(14, 14, 74);
+    height:200px;
+    width:200px;
+    border-radius:50%;
+    background-color:rgb(23, 23, 24);
+    position:absolute;
+    left:30%;
+    top:1%;
+    background-image:url("https://t4.ftcdn.net/jpg/09/61/69/75/240_F_961697523_EFd1m8P4tdcwB0TYvlQAagqKR1xHSuwk.jpg");
+    background-size:cover;
+    backgorund-repeat:no-repeat;
 }
-.h1{
-    text-color:black;
+.text{
+    position:absolute;
+    top:45%;
+    left:24%;
+    font-size:30px;
 }
+.description{
+    position:absolute;
+    top:60%;
+    /* left:30%; */
+    font-size:16px;
+    text-align:justify;
+    text-indent: 50px;
+}
+.avatar:hover{
+    transform:scale(1.1);
+    transition:0.5s;
+}
+.button{
+    position:absolute;
+    top:90%;
+    left:80%;
+    padding:10px 20px;
+    border-radius:10px;
+    background-color:rgb(59, 59, 62);
+    border: 1px;
+    cursor:pointer;
+}
+
