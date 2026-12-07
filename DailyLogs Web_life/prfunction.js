@@ -601,4 +601,39 @@ student=[
 // console.log(sort)
 
 //################################## day 10 ############################################
+const cart=[
+    {id:1,name:'laptop',price:50000,quantity:1},
+    {id:2,name:'mouse',price:500,quantity:2},
+    {id:3,name:'keyboard',price:1500,quantity:1}
+];
+//calculate the total cart values
+// let total=cart.reduce((sum,item)=>sum+item.price*item.quantity,0)
+// console.log(total)                                                                    //52500
 
+//
+//Find the product whose price is greater than 1000
+// let highprice=cart.filter((item)=>item.price>=1000)
+// console.log(highprice)
+
+//output:[
+//   { id: 1, name: 'laptop', price: 50000, quantity: 1 },
+//   { id: 3, name: 'keyboard', price: 1500, quantity: 1 }
+// ]
+
+//create a new array containing only the product names
+// let names=cart.map((item)=>item.name)
+// console.log(names)                                                            //[ 'laptop', 'mouse', 'keyboard' ]
+
+//find the product with id 2
+// let product=cart.filter((item)=>item.id==2)
+// console.log(product)                                                            //[ { id: 2, name: 'mouse', price: 500, quantity: 2 } ]
+
+//increase the quantity of product id 1 without directly mutating the original array
+// let update=cart.map((item)=>(item.id==1?{...item,quantity:item.quantity+1}:item))
+// console.log(update)
+
+//output:[
+//   { id: 1, name: 'laptop', price: 50000, quantity: 2 },
+//   { id: 2, name: 'mouse', price: 500, quantity: 2 },
+//   { id: 3, name: 'keyboard', price: 1500, quantity: 1 }
+// ]
