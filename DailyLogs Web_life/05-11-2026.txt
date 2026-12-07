@@ -280,5 +280,7 @@ advantages of using []
 modifying the object property
 
  
+let pass = student.filter(x=>x.marks>=35)
+let highestmarks=student.reduce((max,s)=>s.max > max.marks? s:max)
 
 
