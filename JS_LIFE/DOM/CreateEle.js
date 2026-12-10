@@ -30,7 +30,12 @@
 
 
 //*source inside multiple h1
-// let s=document.createElement('section')
+let s=document.createElement('section')
 // s.innerHTML="<h1>hello world 1</h1><h1>hello world 2</h1><h1>hello world 3</h1>"
-// s.style.color='blue'
-// document.body.append(s)
+s.innerHTML="<span>hello world 1</span><span>hello world 2</span><span>hello world 3</span>"
+s.style.color='blue'
+s.style.display='flex'
+s.style .flexDirection='column'
+s.style.justifyContent='center'
+s.style.alignItems='center'
+document.body.append(s)
