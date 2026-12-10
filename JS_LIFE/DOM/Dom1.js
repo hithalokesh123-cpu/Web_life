@@ -26,8 +26,8 @@
 
 //* particular h1 to be havethe style 
 //1.way
-//     let section=document.querySelector('section :nth-child(2)')
-//     section.style.color='pink'
+    // let section=document.querySelector('section :nth-child(2)')
+    // section.style.color='pink'
 
 //2.way
 // let section=document.getElementsByTagName('section')
@@ -37,8 +37,8 @@
 
 //^Modifying Attributes
 //* 1)getAttribute
-// let image=document.getElementsByTagName('img')[0]
-// console.log(image.getAttribute('src'))
+let image=document.getElementsByTagName('img')[0]
+console.log(image.getAttribute('src'))
 
 //* 2)setAttribute
 // let image=document.getElementsByTagName('img')[0]
@@ -51,5 +51,5 @@
 // console.log(image.getAttribute('src'))
 
 //* 4)hasAttribute (check present or not)
-let image=document.getElementsByTagName('img')[0]
-console.log(image.hasAttribute('src'))                                    //true
+// let image=document.getElementsByTagName('img')[0]
+// console.log(image.hasAttribute('src'))                                    //true
