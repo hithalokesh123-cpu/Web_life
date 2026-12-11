@@ -78,7 +78,7 @@ DOB:${dobinput}
 Address:${addressinput}`
 
 s.style.lineHeight='30px'
-s.style.textAlign='center'
+// s.style.textAlign='center'
 righthalf.append(heading,avatar,s)
 }
 
