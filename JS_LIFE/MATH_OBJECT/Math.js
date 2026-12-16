@@ -63,3 +63,7 @@
 //^Math.abs()
 // console.log(Math.abs(15.73))                                        //15.73
 // console.log(Math.abs(-15.73))                                       //15.73
+
+
+//^ mATTH.E()
+console.log(Math.E)
